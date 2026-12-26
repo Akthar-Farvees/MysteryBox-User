@@ -9,7 +9,7 @@
     "web": "expo start --web"
   },
   "dependencies": {
-    "@aws-amplify/datastore": "^4.1.11",
+    "@aws-amplify/datastore": "^4.7.30",
     "@react-native-async-storage/async-storage": "1.17.11",
     "@react-native-community/netinfo": "9.3.7",
     "@react-native-picker/picker": "2.4.8",
@@ -18,7 +18,7 @@
     "@react-navigation/native": "^6.1.6",
     "@react-navigation/native-stack": "^6.9.12",
     "amazon-cognito-identity-js": "^6.2.0",
-    "aws-amplify": "^5.2.4",
+    "aws-amplify": "^5.3.42",
     "aws-amplify-react-native": "^7.0.2",
     "core-js": "^3.30.1",
     "expo": "^48.0.9",
